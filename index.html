@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sabina Abdulmanova</title>
+<meta name="description" content="B.Arch to M.S.CDP, Columbia GSAPP">
+<meta property="og:title" content="Sabina Abdulmanova">
+<meta property="og:description" content="B.Arch to M.S.CDP, Columbia GSAPP">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://designed-by-sabina.github.io/abdulmanova/">
+<meta property="og:image" content="https://designed-by-sabina.github.io/abdulmanova/images/boston-bluebikes.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:,">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    padding: clamp(24px, 5vw, 64px);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 64px;
+    background: #fff;
+    color: #111;
+    font: 16px/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  h1 { margin: 0; font-size: inherit; font-weight: 600; }
+  p { margin: 0; }
+  header p { color: #666; }
+  nav { display: flex; gap: 20px; margin-top: 20px; }
+  a { color: inherit; text-underline-offset: 4px; }
+  a:focus-visible { outline: 2px solid #111; outline-offset: 4px; }
+  /* Each item grows by its image's aspect ratio, so the row shares one height. */
+  main { display: flex; gap: 20px; max-width: 1200px; }
+  main a { flex: var(--ratio) 1 0; min-width: 0; text-decoration: none; }
+  main a:hover span { text-decoration: underline; }
+  img { display: block; width: 100%; height: auto; }
+  main span { display: block; margin-top: 10px; font-size: 13px; line-height: 1.4; color: #666; }
+  @media (max-width: 640px) {
+    main { flex-direction: column; gap: 32px; }
+    main a { flex: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Sabina Abdulmanova</h1>
+  <p>B.Arch to M.S.CDP, Columbia GSAPP</p>
+  <nav>
+    <a href="https://www.instagram.com/designed_by_sabina/">Instagram</a>
+    <a href="https://www.linkedin.com/in/sabina-abdulmanova/">LinkedIn</a>
+  </nav>
+</header>
+<main>
+  <a style="--ratio: 1.114" href="https://www.instagram.com/designed_by_sabina/reel/DfA4yUCxb3L/">
+    <img src="images/boston-bluebikes.jpg" width="1018" height="914" alt="Map of Boston with displacement risk in shades of red and Bluebikes trips as blue lines">
+    <span>Displacement Risk versus Bluebike Activity in Boston</span>
+  </a>
+  <a style="--ratio: 0.8" href="https://designed-by-sabina.github.io/computational-design-workflows/">
+    <img src="images/color-playground.jpg" width="731" height="914" alt="Collage of screens from Color Playground, an interactive study of color">
+    <span>Color Playground</span>
+  </a>
+  <a style="--ratio: 1" href="https://www.instagram.com/designed_by_sabina/p/Da4NwyDEef9/">
+    <img src="images/citibike-precedent-study.jpg" width="914" height="914" alt="Poster with maps and charts of CitiBike station balance in New York City">
+    <span>Precedent study poster on the CitiBike Rebalancing Study by Juan Francisco Saldarriaga</span>
+  </a>
+</main>
+</body>
+</html>
